@@ -1,0 +1,14 @@
+{
+  "name": "zaer",
+  "version": "1.0.0",
+  "description": "Find where visitors get stuck on your website. Simulated visitors test it and report what to fix.",
+  "author": {
+    "name": "Zaer",
+    "url": "https://zaer.ai"
+  },
+  "homepage": "https://zaer.ai/developers/mcp",
+  "repository": "https://github.com/ZaerHQ/zaer-mcp",
+  "license": "MIT",
+  "keywords": ["zaer", "zaer mcp"],
+  "logo": "assets/logo.svg"
+}
