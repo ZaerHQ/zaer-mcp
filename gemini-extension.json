@@ -1,0 +1,10 @@
+{
+  "name": "zaer",
+  "version": "1.0.0",
+  "description": "Find where visitors get stuck on your website. Simulated visitors test it and report what to fix.",
+  "mcpServers": {
+    "zaer": {
+      "httpUrl": "https://mcp.zaer.ai/mcp"
+    }
+  }
+}
