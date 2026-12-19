@@ -1,0 +1,15 @@
+{
+  "name": "zaer",
+  "displayName": "Zaer",
+  "version": "1.0.0",
+  "description": "Find where visitors get stuck on your website. Simulated visitors test it and report what to fix.",
+  "author": {
+    "name": "Zaer",
+    "email": "support@zaer.ai"
+  },
+  "homepage": "https://zaer.ai/developers",
+  "repository": "https://github.com/zaerhq/zaer-mcp",
+  "license": "MIT",
+  "logo": "assets/logo.svg",
+  "keywords": ["usability-testing", "ux", "website-testing", "analytics", "mcp"]
+}
