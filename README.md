@@ -1,5 +1,7 @@
 # Zaer MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-zaerhq-zaer-mcp-a2e4b233/badge.svg)](https://www.tensorblock.co/mcp/servers/github-zaerhq-zaer-mcp-a2e4b233)
+
 Find where visitors get stuck on your website. Zaer sends simulated visitors to your site with a goal, such as "find the pricing and sign up", and reports what got in their way, why, and what to change.
 
 This is the official, hosted MCP server for [Zaer](https://zaer.ai). There is nothing to install or run: connect your AI app to the address below and sign in with your Zaer account.
